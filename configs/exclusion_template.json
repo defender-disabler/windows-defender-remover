@@ -1,0 +1,8 @@
+{
+  "requireTamperOff": true,
+  "exclusionPaths": [
+    "C:\\DevBuilds",
+    "D:\\VMs"
+  ],
+  "auditOnly": true
+}
